@@ -40,6 +40,6 @@ cta = 'Tải miễn phí  →'
 cf = f(bold, 32); cw = d.textlength(cta, font=cf)
 d.rounded_rectangle((70, 494, 70 + cw + 64, 560), 33, fill=ACC)
 d.text((102, 502), cta, font=cf, fill=(35, 26, 0))
-d.text((70 + cw + 100, 510), 'KHBD · Bài giảng · Phiếu học tập · Đánh giá', font=f(reg, 26), fill=SOFT)
+d.text((70 + cw + 100, 510), 'KHBD · Hoạt động học · Đánh giá năng lực AI', font=f(reg, 26), fill=SOFT)
 img.save(out, optimize=True)
 print('ok')
