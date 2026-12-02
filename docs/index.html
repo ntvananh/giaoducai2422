@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chuyên đề Giáo dục AI theo QĐ 2422 – Tài liệu từng lớp</title>
+<meta name="description" content="Tài liệu chuyên đề Giáo dục Trí tuệ nhân tạo theo QĐ 2422 cho từng lớp 1–12: kế hoạch bài dạy, bài giảng, phiếu học tập, gợi ý đánh giá. Miễn phí cho giáo viên.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ntvananh.github.io/giaoducai2422/">
+<meta property="og:title" content="Chuyên đề Giáo dục AI theo QĐ 2422 – Tài liệu từng lớp 1–12">
+<meta property="og:description" content="Tài liệu chuyên đề Giáo dục Trí tuệ nhân tạo theo QĐ 2422 cho từng lớp 1–12: kế hoạch bài dạy, bài giảng, phiếu học tập, gợi ý đánh giá. Miễn phí cho giáo viên.">
+<meta property="og:image" content="https://ntvananh.github.io/giaoducai2422/anh-chia-se.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%23f2a516%22/><text x=%2250%22 y=%2268%22 font-size=%2252%22 font-weight=%22800%22 text-anchor=%22middle%22 fill=%22%2314294d%22 font-family=%22Arial%22>AI</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#14294d; --ink:#1f2a3d; --muted:#5b6578; --line:#e4e0d6;
+    --bg:#fbf8f2; --card:#ffffff; --accent:#f2a516; --accent-d:#d98c00;
+    --th:#1e9e6a; --th-bg:#e6f6ef;
+    --cs:#2563c9; --cs-bg:#e8f0fd;
+    --pt:#7a3fc4; --pt-bg:#f1eafb;
+    --r:16px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Be Vietnam Pro",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:16px}
+  a{color:inherit}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;font:inherit;font-weight:700;
+       background:var(--accent);color:#231a00;padding:14px 26px;border-radius:999px;text-decoration:none;transition:.2s}
+  .btn:hover{background:var(--accent-d);transform:translateY(-1px)}
+  .btn.ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.5)}
+  .btn.ghost:hover{background:rgba(255,255,255,.1)}
+  .btn.dark{background:var(--navy);color:#fff}
+  .btn.dark:hover{background:#0d1d38}
+
+  /* Header */
+  header{position:sticky;top:0;z-index:20;background:rgba(20,41,77,.97);backdrop-filter:blur(6px)}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .logo{color:#fff;font-weight:800;font-size:18px;display:flex;align-items:center;gap:10px;text-decoration:none}
+  .logo b{background:var(--accent);color:var(--navy);border-radius:8px;padding:2px 8px;font-size:14px}
+  header nav a{color:#cfd8ea;text-decoration:none;margin-left:22px;font-size:15px;font-weight:500}
+  header nav a:hover{color:#fff}
+  header .btn{padding:9px 18px;font-size:14px;margin-left:22px}
+  @media(max-width:760px){header nav a:not(.btn){display:none}}
+
+  /* Hero */
+  .hero{background:radial-gradient(1000px 500px at 85% -10%,#2a4f8f 0%,transparent 60%),var(--navy);color:#fff;padding:72px 0 88px;overflow:hidden}
+  .hero .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center}
+  .tag{display:inline-block;background:rgba(242,165,22,.15);color:#ffc955;border:1px solid rgba(242,165,22,.4);
+       padding:6px 14px;border-radius:999px;font-size:14px;font-weight:600;margin-bottom:20px}
+  .hero h1{font-size:clamp(30px,4.4vw,48px);line-height:1.18;font-weight:800;margin-bottom:18px}
+  .hero h1 em{font-style:normal;color:var(--accent)}
+  .hero p.lead{font-size:18px;color:#cfd8ea;margin-bottom:30px;max-width:560px}
+  .hero .ctas{display:flex;gap:14px;flex-wrap:wrap}
+  .stats{display:flex;gap:34px;margin-top:40px;flex-wrap:wrap}
+  .stats div{font-size:14px;color:#a9b6cf}
+  .stats strong{display:block;font-size:28px;color:#fff;font-weight:800}
+  .hero-card{background:#fff;color:var(--ink);border-radius:22px;padding:26px;box-shadow:0 30px 60px rgba(0,0,0,.3);position:relative}
+  .hero-card::before{content:"";position:absolute;inset:-14px 24px auto auto;width:90px;height:90px;border-radius:50%;background:var(--accent);opacity:.9;z-index:-1}
+  .hero-card h3{font-size:17px;margin-bottom:14px}
+  .lv-row{display:flex;align-items:center;gap:14px;padding:13px 14px;border-radius:12px;margin-bottom:10px;cursor:pointer;transition:.2s;border:1px solid transparent}
+  .lv-row:hover{border-color:var(--line);transform:translateX(4px)}
+  .lv-row .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:22px;flex:none}
+  .lv-row b{display:block;font-size:15px}
+  .lv-row span{font-size:13px;color:var(--muted)}
+  .lv-row .arr{margin-left:auto;color:var(--muted);font-size:20px}
+  .lv-th{background:var(--th-bg)} .lv-th .ic{background:var(--th);color:#fff}
+  .lv-cs{background:var(--cs-bg)} .lv-cs .ic{background:var(--cs);color:#fff}
+  .lv-pt{background:var(--pt-bg)} .lv-pt .ic{background:var(--pt);color:#fff}
+  .author{display:flex;gap:12px;align-items:center;margin-top:16px;padding-top:16px;border-top:1px dashed var(--line);font-size:13px;color:var(--muted)}
+  .author .av{width:40px;height:40px;border-radius:50%;background:#fff4dc;color:#fff;font-size:20px;display:grid;place-items:center;font-weight:800;flex:none}
+  .author b{color:var(--ink)}
+  @media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.hero{padding:48px 0 64px}}
+
+  /* Sections */
+  section{padding:80px 0}
+  .sec-head{text-align:center;max-width:680px;margin:0 auto 44px}
+  .sec-head small{color:var(--accent-d);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:13px}
+  .sec-head h2{font-size:clamp(26px,3.2vw,36px);line-height:1.25;color:var(--navy);margin:8px 0 12px;font-weight:800}
+  .sec-head p{color:var(--muted)}
+
+  .feat{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .feat .it{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px 22px}
+  .feat .num{width:46px;height:46px;border-radius:12px;background:#fff4dc;display:grid;place-items:center;font-size:24px;margin-bottom:14px}
+  .feat h3{font-size:17px;color:var(--navy);margin-bottom:6px}
+  .feat p{font-size:14.5px;color:var(--muted)}
+  @media(max-width:900px){.feat{grid-template-columns:1fr 1fr}}
+  @media(max-width:520px){.feat{grid-template-columns:1fr}}
+
+  /* Level chooser */
+  #chon-lop{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .tabs{display:flex;justify-content:center;gap:10px;margin-bottom:34px;flex-wrap:wrap}
+  .tab{border:2px solid var(--line);background:#fff;font:inherit;font-weight:700;font-size:16px;padding:12px 24px;border-radius:999px;cursor:pointer;color:var(--muted);transition:.2s}
+  .tab[data-lv="th"].on{background:var(--th);border-color:var(--th);color:#fff}
+  .tab[data-lv="cs"].on{background:var(--cs);border-color:var(--cs);color:#fff}
+  .tab[data-lv="pt"].on{background:var(--pt);border-color:var(--pt);color:#fff}
+  .panel{display:none;grid-template-columns:1fr 1.5fr;gap:36px;align-items:start}
+  .panel.on{display:grid}
+  .panel .info{border-radius:20px;padding:30px}
+  .panel .info h3{font-size:24px;margin-bottom:8px}
+  .panel .info p{color:var(--muted);margin-bottom:16px}
+  .panel .info ul{list-style:none}
+  .panel .info li{padding:7px 0 7px 28px;position:relative;font-size:15px}
+  .panel .info li::before{content:"✓";position:absolute;left:0;top:7px;width:20px;height:20px;border-radius:50%;color:#fff;font-size:12px;display:grid;place-items:center;font-weight:800}
+  #p-th .info{background:var(--th-bg)} #p-th .info h3{color:var(--th)} #p-th li::before{background:var(--th)}
+  #p-cs .info{background:var(--cs-bg)} #p-cs .info h3{color:var(--cs)} #p-cs li::before{background:var(--cs)}
+  #p-pt .info{background:var(--pt-bg)} #p-pt .info h3{color:var(--pt)} #p-pt li::before{background:var(--pt)}
+  .grades{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px}
+  .grade{background:var(--card);border:2px solid var(--line);border-radius:var(--r);padding:22px 16px 18px;text-align:center;cursor:pointer;transition:.2s;font:inherit;color:inherit}
+  .grade:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(20,41,77,.1)}
+  .grade .n{font-size:44px;font-weight:800;line-height:1}
+  .grade .l{font-size:14px;color:var(--muted);margin:4px 0 14px;display:block}
+  .grade .dl{display:inline-block;font-size:13px;font-weight:700;padding:7px 14px;border-radius:999px;color:#fff}
+  #p-th .grade:hover{border-color:var(--th)} #p-th .n{color:var(--th)} #p-th .dl{background:var(--th)}
+  #p-cs .grade:hover{border-color:var(--cs)} #p-cs .n{color:var(--cs)} #p-cs .dl{background:var(--cs)}
+  #p-pt .grade:hover{border-color:var(--pt)} #p-pt .n{color:var(--pt)} #p-pt .dl{background:var(--pt)}
+  .hint{text-align:center;margin-top:26px;color:var(--muted);font-size:14px}
+  @media(max-width:860px){.panel.on{grid-template-columns:1fr}}
+
+  /* Steps */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;counter-reset:s}
+  .step{text-align:center;padding:10px 18px}
+  .step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:56px;height:56px;margin:0 auto 14px;border-radius:50%;background:var(--navy);color:#fff;font-size:22px;font-weight:800}
+  .step h3{color:var(--navy);font-size:17px;margin-bottom:6px}
+  .step p{color:var(--muted);font-size:14.5px}
+  @media(max-width:700px){.steps{grid-template-columns:1fr}}
+
+  /* Community */
+  .community{background:var(--navy);color:#fff;border-radius:24px;padding:44px;display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center}
+  .community h2{font-size:clamp(24px,3vw,32px);line-height:1.3;margin-bottom:12px}
+  .community p{color:#cfd8ea;margin-bottom:18px}
+  .community ul{list-style:none;margin-bottom:24px}
+  .community li{padding:5px 0;color:#e6ecf7}
+  .qr-box{background:#fff;border-radius:20px;padding:20px;text-align:center;color:var(--ink);max-width:280px;justify-self:center;width:100%}
+  #qrBig,#qrSmall{image-rendering:pixelated}
+  .qr-box img{width:100%;aspect-ratio:1;object-fit:contain;display:block;border-radius:10px;background:#f3f3f3}
+  .qr-box small{display:block;margin-top:10px;color:var(--muted);font-size:13px}
+  @media(max-width:760px){.community{grid-template-columns:1fr;padding:30px 22px}}
+
+  /* FAQ */
+  .faq{max-width:780px;margin:0 auto}
+  .faq details{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:12px;padding:0 22px}
+  .faq summary{cursor:pointer;font-weight:700;padding:18px 0;color:var(--navy);list-style:none;position:relative;padding-right:30px}
+  .faq summary::after{content:"+";position:absolute;right:0;top:14px;font-size:24px;color:var(--accent-d)}
+  .faq details[open] summary::after{content:"–"}
+  .faq details p{padding:0 0 18px;color:var(--muted)}
+
+  footer{background:#0d1d38;color:#a9b6cf;padding:36px 0;font-size:14px;text-align:center}
+  footer b{color:#fff}
+
+  /* Modal */
+  .modal{position:fixed;inset:0;background:rgba(10,20,40,.6);display:none;align-items:center;justify-content:center;padding:16px;z-index:50}
+  .modal.on{display:flex}
+  .box{background:#fff;border-radius:22px;width:100%;max-width:480px;max-height:94vh;overflow:auto;position:relative;animation:pop .25s ease}
+  @keyframes pop{from{transform:translateY(16px);opacity:0}to{transform:none;opacity:1}}
+  .box-head{padding:24px 26px 18px;border-radius:22px 22px 0 0;color:#fff;background:var(--navy)}
+  .box-head.th{background:var(--th)} .box-head.cs{background:var(--cs)} .box-head.pt{background:var(--pt)}
+  .box-head small{opacity:.85;font-size:13px}
+  .box-head h3{font-size:22px;line-height:1.3}
+  .x{position:absolute;right:14px;top:12px;background:rgba(255,255,255,.2);border:0;color:#fff;width:34px;height:34px;border-radius:50%;font-size:20px;cursor:pointer}
+  form{padding:22px 26px 26px}
+  .f{margin-bottom:14px}
+  .f label{display:block;font-weight:600;font-size:14px;margin-bottom:6px}
+  .f label i{color:#d23;font-style:normal}
+  .f input,.f select{width:100%;font:inherit;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+  .f input:focus,.f select:focus{outline:none;border-color:var(--cs);box-shadow:0 0 0 3px rgba(37,99,201,.15)}
+  .f.err input,.f.err select{border-color:#d23}
+  .f .msg{display:none;color:#d23;font-size:13px;margin-top:4px}
+  .f.err .msg{display:block}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  @media(max-width:460px){.row2{grid-template-columns:1fr}}
+  form .btn{width:100%;margin-top:6px}
+  form .btn[disabled]{opacity:.6;cursor:wait}
+  .note{font-size:12.5px;color:var(--muted);text-align:center;margin-top:10px}
+  .server-err{display:none;background:#fdecec;color:#a11;padding:10px 12px;border-radius:10px;font-size:14px;margin-bottom:12px}
+  .done{display:none;padding:26px;text-align:center}
+  .done .ok{width:64px;height:64px;border-radius:50%;background:#e6f6ef;color:var(--th);font-size:34px;display:grid;place-items:center;margin:0 auto 12px}
+  .done h3{color:var(--navy);font-size:21px;margin-bottom:6px}
+  .done p{color:var(--muted);font-size:14.5px;margin-bottom:16px}
+  .done .qr-mini{border:1px dashed var(--line);border-radius:16px;padding:16px;margin-top:20px}
+  .done .qr-mini img{width:170px;height:170px;object-fit:contain;display:block;margin:10px auto}
+  .done .qr-mini a{font-size:14px;font-weight:700;color:var(--cs)}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top"><b>AI</b> Giáo dục AI 2422</a>
+    <nav>
+      <a href="#tai-lieu">Bộ tài liệu</a>
+      <a href="#chon-lop">Chọn lớp</a>
+      <a href="#cong-dong">Cộng đồng</a>
+      <a class="btn" href="#chon-lop">Tải tài liệu</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <span class="tag">📘 Theo khung nội dung Giáo dục AI – QĐ 2422</span>
+      <h1>Chuyên đề <em>Giáo dục Trí tuệ nhân tạo</em> cho từng lớp, từ lớp 1 đến lớp 12</h1>
+      <p class="lead">Bộ tài liệu soạn sẵn giúp thầy cô tự tin triển khai chuyên đề AI cho học sinh: kế hoạch bài dạy, bài giảng trình chiếu, phiếu học tập và gợi ý đánh giá — chia theo cấp Tiểu học, THCS, THPT.</p>
+      <div class="ctas">
+        <a class="btn" href="#chon-lop">Chọn lớp & tải miễn phí →</a>
+        <a class="btn ghost" href="#cong-dong">Tham gia cộng đồng</a>
+      </div>
+      <div class="stats">
+        <div><strong>3</strong>cấp học</div>
+        <div><strong>12</strong>khối lớp</div>
+        <div><strong>12 tiết</strong>chuyên đề / lớp</div>
+      </div>
+    </div>
+    <div class="hero-card">
+      <h3>Bấm vào cấp học của thầy cô</h3>
+      <div class="lv-row lv-th" onclick="goLevel('th')"><div class="ic">🌱</div><div><b>Tiểu học</b><span>Lớp 1 – 5</span></div><div class="arr">›</div></div>
+      <div class="lv-row lv-cs" onclick="goLevel('cs')"><div class="ic">🔍</div><div><b>Trung học cơ sở</b><span>Lớp 6 – 9</span></div><div class="arr">›</div></div>
+      <div class="lv-row lv-pt" onclick="goLevel('pt')"><div class="ic">🚀</div><div><b>Trung học phổ thông</b><span>Lớp 10 – 12</span></div><div class="arr">›</div></div>
+      <div class="author"><div class="av">📚</div><div>Tham khảo tài liệu giảng dạy:<br><b>Bộ sách “Trí tuệ nhân tạo” lớp 1 – 12</b>, NXB Giáo dục Việt Nam</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- BỘ TÀI LIỆU -->
+<section id="tai-lieu">
+  <div class="wrap">
+    <div class="sec-head">
+      <small>Bộ tài liệu gồm những gì</small>
+      <h2>Mở ra là dạy được ngay, không phải soạn lại từ đầu</h2>
+      <p>Mỗi lớp có một thư mục riêng trên Google Drive, bám sát yêu cầu cần đạt của khung nội dung 2422 và hướng dẫn tại CV 5588.</p>
+    </div>
+    <div class="feat">
+      <div class="it"><div class="num">📝</div><h3>Kế hoạch bài dạy</h3><p>KHBD chi tiết cho 12 tiết chuyên đề, có mục tiêu, tiến trình và hoạt động cụ thể.</p></div>
+      <div class="it"><div class="num">🖥️</div><h3>Bài giảng trình chiếu</h3><p>Slide sinh động, phù hợp lứa tuổi, thầy cô chỉnh sửa được theo lớp mình.</p></div>
+      <div class="it"><div class="num">🧩</div><h3>Phiếu học tập & trò chơi</h3><p>Hoạt động trải nghiệm, phiếu bài tập in sẵn, có cả hoạt động không cần máy tính.</p></div>
+      <div class="it"><div class="num">🎯</div><h3>Gợi ý đánh giá năng lực</h3><p>Tiêu chí và công cụ đánh giá năng lực AI của học sinh theo từng chủ đề.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CHỌN LỚP -->
+<section id="chon-lop">
+  <div class="wrap">
+    <div class="sec-head">
+      <small>Tải tài liệu miễn phí</small>
+      <h2>Chọn cấp học, rồi chọn lớp thầy cô cần</h2>
+      <p>Điền thông tin ngắn gọn, đường link Google Drive của lớp đó sẽ hiện ra ngay.</p>
+    </div>
+    <div class="tabs">
+      <button class="tab on" data-lv="th" onclick="goLevel('th',true)">🌱 Tiểu học</button>
+      <button class="tab" data-lv="cs" onclick="goLevel('cs',true)">🔍 Trung học cơ sở</button>
+      <button class="tab" data-lv="pt" onclick="goLevel('pt',true)">🚀 Trung học phổ thông</button>
+    </div>
+
+    <div class="panel on" id="p-th">
+      <div class="info">
+        <h3>Chuyên đề cấp Tiểu học</h3>
+        <p>Học sinh làm quen với AI qua trò chơi, câu chuyện và hoạt động trải nghiệm gần gũi.</p>
+        <ul>
+          <li>Nhận biết AI trong cuộc sống quanh em</li>
+          <li>Máy “học” như thế nào – qua trò chơi phân loại</li>
+          <li>Dùng AI an toàn, hỏi người lớn khi cần</li>
+          <li>Nhiều hoạt động không cần máy tính</li>
+        </ul>
+      </div>
+      <div class="grades" data-lv="th"></div>
+    </div>
+
+    <div class="panel" id="p-cs">
+      <div class="info">
+        <h3>Chuyên đề cấp THCS</h3>
+        <p>Học sinh hiểu cách AI học từ dữ liệu và bắt đầu dùng AI có trách nhiệm.</p>
+        <ul>
+          <li>Dữ liệu, mô hình và cách máy học</li>
+          <li>Thử huấn luyện mô hình đơn giản</li>
+          <li>Đánh giá thông tin do AI tạo ra</li>
+          <li>Đạo đức, quyền riêng tư khi dùng AI</li>
+        </ul>
+      </div>
+      <div class="grades" data-lv="cs"></div>
+    </div>
+
+    <div class="panel" id="p-pt">
+      <div class="info">
+        <h3>Chuyên đề cấp THPT</h3>
+        <p>Học sinh vận dụng AI để giải quyết vấn đề thực tiễn và định hướng nghề nghiệp.</p>
+        <ul>
+          <li>Ứng dụng AI vào học tập và dự án</li>
+          <li>Thiết kế giải pháp AI đơn giản</li>
+          <li>Rủi ro, thiên kiến và trách nhiệm xã hội</li>
+          <li>AI và các nghề nghiệp tương lai</li>
+        </ul>
+      </div>
+      <div class="grades" data-lv="pt"></div>
+    </div>
+    <p class="hint">💡 Đăng ký một lần, các lần tải lớp khác thông tin sẽ được điền sẵn.</p>
+  </div>
+</section>
+
+<!-- CÁC BƯỚC -->
+<section>
+  <div class="wrap">
+    <div class="sec-head"><small>Chỉ 3 bước</small><h2>Nhận tài liệu trong chưa đầy 1 phút</h2></div>
+    <div class="steps">
+      <div class="step"><h3>Chọn lớp</h3><p>Chọn cấp học và khối lớp thầy cô đang giảng dạy.</p></div>
+      <div class="step"><h3>Điền thông tin</h3><p>Họ tên, số điện thoại, email và tỉnh/thành để nhận cập nhật tài liệu.</p></div>
+      <div class="step"><h3>Mở Drive & vào nhóm</h3><p>Bấm mở thư mục tài liệu và quét QR vào nhóm cộng đồng để được hỗ trợ.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CỘNG ĐỒNG -->
+<section id="cong-dong" style="padding-top:0">
+  <div class="wrap">
+    <div class="community">
+      <div>
+        <h2>Tham gia cộng đồng giáo viên dạy AI để được hỗ trợ khi giảng dạy</h2>
+        <p>Không ai phải dạy một mình. Trong nhóm, thầy cô được:</p>
+        <ul>
+          <li>✅ Hỏi đáp trực tiếp khi gặp khó trong tiết dạy</li>
+          <li>✅ Nhận tài liệu cập nhật, bản sửa lỗi sớm nhất</li>
+          <li>✅ Chia sẻ, học hỏi cách tổ chức lớp từ đồng nghiệp</li>
+          <li>✅ Thông báo các buổi tập huấn trực tuyến</li>
+        </ul>
+        <a class="btn" id="groupBtn" href="#" target="_blank" rel="noopener">Tham gia nhóm ngay →</a>
+      </div>
+      <div class="qr-box">
+        <img id="qrBig" alt="Mã QR nhóm cộng đồng">
+        <small>Mở camera điện thoại → Quét mã QR để vào nhóm Facebook</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><small>Câu hỏi thường gặp</small><h2>Thầy cô hay hỏi</h2></div>
+    <div class="faq">
+      <details><summary>Tài liệu có mất phí không?</summary><p>Hoàn toàn miễn phí cho giáo viên. Thầy cô chỉ cần điền thông tin để nhận đường link và các bản cập nhật.</p></details>
+      <details><summary>Tôi dạy nhiều lớp thì tải thế nào?</summary><p>Thầy cô bấm lần lượt vào từng lớp. Từ lần thứ hai, thông tin đã được điền sẵn, chỉ cần bấm “Nhận tài liệu”.</p></details>
+      <details><summary>Tôi có được chỉnh sửa tài liệu không?</summary><p>Được. Thầy cô tải về hoặc tạo bản sao trên Google Drive để điều chỉnh cho phù hợp học sinh lớp mình.</p></details>
+      <details><summary>Trường tôi chưa có phòng máy thì dạy được không?</summary><p>Được. Bộ tài liệu có nhiều hoạt động không cần máy tính, đặc biệt ở cấp Tiểu học.</p></details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><b>Giáo dục AI 2422</b> · Tài liệu chuyên đề Giáo dục Trí tuệ nhân tạo cho giáo viên phổ thông</p>
+    <p style="margin-top:6px">Tham khảo tài liệu giảng dạy: Bộ sách “Trí tuệ nhân tạo” lớp 1 – 12, NXB Giáo dục Việt Nam · Thông tin của thầy cô chỉ dùng để gửi tài liệu và hỗ trợ giảng dạy.</p>
+  </div>
+</footer>
+
+<!-- MODAL FORM -->
+<div class="modal" id="modal" onclick="if(event.target===this)closeForm()">
+  <div class="box">
+    <div class="box-head" id="boxHead">
+      <button class="x" onclick="closeForm()" aria-label="Đóng">×</button>
+      <small id="boxLevel">Chuyên đề cấp Tiểu học</small>
+      <h3 id="boxTitle">Nhận tài liệu Lớp 1</h3>
+    </div>
+
+    <form id="frm" novalidate>
+      <div class="server-err" id="serverErr"></div>
+      <div class="f"><label>Lớp cần tải <i>*</i></label>
+        <select id="lop" name="lop"></select></div>
+      <div class="f" data-k="hoTen"><label>Họ và tên <i>*</i></label>
+        <input id="hoTen" name="hoTen" placeholder="VD: Nguyễn Văn An" autocomplete="name">
+        <div class="msg">Thầy cô vui lòng nhập họ và tên.</div></div>
+      <div class="row2">
+        <div class="f" data-k="sdt"><label>Số điện thoại <i>*</i></label>
+          <input id="sdt" name="sdt" type="tel" inputmode="numeric" placeholder="VD: 0912 345 678" autocomplete="tel">
+          <div class="msg">Số điện thoại chưa đúng.</div></div>
+        <div class="f" data-k="tinh"><label>Tỉnh/Thành phố <i>*</i></label>
+          <select id="tinh" name="tinh"><option value="">-- Chọn tỉnh --</option></select>
+          <div class="msg">Vui lòng chọn tỉnh.</div></div>
+      </div>
+      <div class="f" data-k="email"><label>Email <i>*</i></label>
+        <input id="email" name="email" type="email" placeholder="VD: ten@gmail.com" autocomplete="email">
+        <div class="msg">Email chưa đúng.</div></div>
+      <button class="btn dark" id="sendBtn" type="submit">Nhận tài liệu ngay</button>
+      <p class="note">🔒 Thông tin chỉ dùng để gửi tài liệu và hỗ trợ giảng dạy.</p>
+    </form>
+
+    <div class="done" id="done">
+      <div class="ok">✓</div>
+      <h3 id="doneTitle">Đã sẵn sàng!</h3>
+      <p>Bấm nút dưới đây để mở thư mục tài liệu trên Google Drive.</p>
+      <a class="btn" id="driveBtn" href="#" target="_blank" rel="noopener">📂 Mở tài liệu trên Google Drive</a>
+      <div class="qr-mini">
+        <b>Bước cuối: quét QR vào nhóm hỗ trợ</b>
+        <img id="qrSmall" alt="Mã QR nhóm cộng đồng">
+        <a id="groupLink" href="#" target="_blank" rel="noopener">Hoặc bấm vào đây để tham gia nhóm</a>
+      </div>
+      <p style="margin:16px 0 0"><a href="#" onclick="closeForm();goLevel(curLv,true);return false" style="color:var(--muted);font-size:14px">← Tải tài liệu lớp khác</a></p>
+    </div>
+  </div>
+</div>
+
+<script>
+  var LEVELS = {
+    th:{name:'Tiểu học', grades:[1,2,3,4,5]},
+    cs:{name:'Trung học cơ sở', grades:[6,7,8,9]},
+    pt:{name:'Trung học phổ thông', grades:[10,11,12]}
+  };
+  var TINH = ['Hà Nội','TP. Hồ Chí Minh','Hải Phòng','Đà Nẵng','Cần Thơ','Huế',
+    'An Giang','Bắc Ninh','Cà Mau','Cao Bằng','Đắk Lắk','Điện Biên','Đồng Nai','Đồng Tháp',
+    'Gia Lai','Hà Tĩnh','Hưng Yên','Khánh Hòa','Lai Châu','Lâm Đồng','Lạng Sơn','Lào Cai',
+    'Nghệ An','Ninh Bình','Phú Thọ','Quảng Ngãi','Quảng Ninh','Quảng Trị','Sơn La',
+    'Tây Ninh','Thái Nguyên','Thanh Hóa','Tuyên Quang','Vĩnh Long'];
+  var QR_ANH = 'data:image/png;base64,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';
+  var CFG = {linkNhom:'#', qr:''};
+  var curLv = 'th';
+  var API = 'https://script.google.com/macros/s/AKfycbxPHMoVyuM-IjBIEemvjn1bx_vRfse4mBNivNN7tpJSnqEHOaXYV5L3yp2dhXORouB6nA/exec';
+
+  function $(id){return document.getElementById(id)}
+  function levelOf(g){for(var k in LEVELS) if(LEVELS[k].grades.indexOf(+g)>-1) return k}
+
+  // Vẽ các ô lớp
+  document.querySelectorAll('.grades').forEach(function(box){
+    var lv = box.dataset.lv;
+    LEVELS[lv].grades.forEach(function(g){
+      var b = document.createElement('button');
+      b.className='grade'; b.type='button';
+      b.innerHTML='<div class="n">'+g+'</div><span class="l">Lớp '+g+'</span><span class="dl">⬇ Tải tài liệu</span>';
+      b.onclick=function(){openForm(g)};
+      box.appendChild(b);
+    });
+  });
+  // Danh sách tỉnh & lớp
+  TINH.forEach(function(t){var o=document.createElement('option');o.textContent=t;$('tinh').appendChild(o)});
+  for(var k in LEVELS){
+    var og=document.createElement('optgroup');og.label=LEVELS[k].name;
+    LEVELS[k].grades.forEach(function(g){var o=document.createElement('option');o.value=g;o.textContent='Lớp '+g;og.appendChild(o)});
+    $('lop').appendChild(og);
+  }
+  $('lop').onchange=function(){setHead(this.value)};
+
+  function goLevel(lv, stay){
+    curLv=lv;
+    document.querySelectorAll('.tab').forEach(function(t){t.classList.toggle('on',t.dataset.lv===lv)});
+    document.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p.id==='p-'+lv)});
+    if(!stay) $('chon-lop').scrollIntoView({behavior:'smooth'});
+  }
+
+  function setHead(g){
+    var lv=levelOf(g); curLv=lv;
+    $('boxHead').className='box-head '+lv;
+    $('boxLevel').textContent='Chuyên đề cấp '+LEVELS[lv].name;
+    $('boxTitle').textContent='Nhận tài liệu Lớp '+g;
+  }
+
+  function openForm(g){
+    $('lop').value=g; setHead(g);
+    $('frm').style.display='block'; $('done').style.display='none';
+    $('serverErr').style.display='none';
+    document.querySelectorAll('.f.err').forEach(function(f){f.classList.remove('err')});
+    try{ // điền sẵn thông tin lần trước
+      var s=JSON.parse(localStorage.getItem('gv2422')||'{}');
+      ['hoTen','sdt','email','tinh'].forEach(function(k){ if(s[k] && !$(k).value) $(k).value=s[k]; });
+    }catch(e){}
+    $('modal').classList.add('on'); document.body.style.overflow='hidden';
+  }
+  function closeForm(){ $('modal').classList.remove('on'); document.body.style.overflow=''; }
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') closeForm(); });
+
+  function validate(d){
+    var ok=true;
+    function mark(k,bad){ document.querySelector('.f[data-k="'+k+'"]').classList.toggle('err',bad); if(bad) ok=false; }
+    mark('hoTen', d.hoTen.length<2);
+    mark('sdt', !/^(0|\+?84)\d{9}$/.test(d.sdt));
+    mark('email', !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(d.email));
+    mark('tinh', !d.tinh);
+    return ok;
+  }
+
+  $('frm').onsubmit=function(e){
+    e.preventDefault();
+    var d={ lop:$('lop').value, hoTen:$('hoTen').value.trim().replace(/\s+/g,' '),
+            sdt:$('sdt').value.replace(/[\s.\-]/g,''), email:$('email').value.trim(), tinh:$('tinh').value };
+    if(!validate(d)) return;
+    var btn=$('sendBtn'); btn.disabled=true; btn.textContent='Đang gửi...';
+    $('serverErr').style.display='none';
+    function ok(res){
+      btn.disabled=false; btn.textContent='Nhận tài liệu ngay';
+      try{ localStorage.setItem('gv2422', JSON.stringify({hoTen:d.hoTen,sdt:d.sdt,email:d.email,tinh:d.tinh})); }catch(e){}
+      $('doneTitle').textContent='Tài liệu Lớp '+d.lop+' đã sẵn sàng!';
+      $('driveBtn').href=res.link || '#';
+      $('frm').style.display='none'; $('done').style.display='block';
+    }
+    function fail(err){
+      btn.disabled=false; btn.textContent='Nhận tài liệu ngay';
+      $('serverErr').textContent=(err && err.message ? err.message : 'Có lỗi xảy ra') + ' Thầy cô vui lòng thử lại.';
+      $('serverErr').style.display='block';
+    }
+    fetch(API,{method:'POST',body:JSON.stringify(d)})
+      .then(function(r){return r.json()})
+      .then(function(res){ res.ok ? ok(res) : fail({message:res.error}); })
+      .catch(function(){ fail({message:'Không kết nối được, kiểm tra mạng.'}); });
+  };
+
+  function applyCfg(c){
+    CFG=c||CFG;
+    var qr = CFG.qr || QR_ANH;
+    $('qrBig').src=qr; $('qrSmall').src=qr;
+    $('groupBtn').href=CFG.linkNhom; $('groupLink').href=CFG.linkNhom;
+  }
+  applyCfg({linkNhom:'https://www.facebook.com/groups/1494316838730596', qr:''});
+</script>
+</body>
+</html>
