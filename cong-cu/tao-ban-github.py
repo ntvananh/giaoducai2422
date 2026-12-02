@@ -11,11 +11,11 @@ def rep(old, new):
     assert h.count(old) == 1, ('not unique/missing', old[:60], h.count(old))
     h = h.replace(old, new)
 
-desc = 'Tài liệu chuyên đề Giáo dục Trí tuệ nhân tạo theo QĐ 2422 cho từng lớp 1–12: kế hoạch bài dạy, bài giảng, phiếu học tập, gợi ý đánh giá. Miễn phí cho giáo viên.'
+desc = 'Bộ tài liệu soạn sẵn giúp thầy cô triển khai chuyên đề giáo dục Trí tuệ nhân tạo từ lớp 1 đến lớp 12: kế hoạch bài dạy, hoạt động học và gợi ý đánh giá năng lực AI cho học sinh.'
 og = f'''<meta name="description" content="{desc}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{SITE}">
-<meta property="og:title" content="Chuyên đề Giáo dục AI theo QĐ 2422 – Tài liệu từng lớp 1–12">
+<meta property="og:title" content="Chuyên đề giáo dục AI theo khung nội dung 2422 – Tài liệu từng lớp 1–12">
 <meta property="og:description" content="{desc}">
 <meta property="og:image" content="{SITE}anh-chia-se.png">
 <meta property="og:image:width" content="1200">
